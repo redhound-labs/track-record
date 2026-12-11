@@ -1,10 +1,10 @@
 {
   "archive_head": {
-    "as_of_date": "2026-12-10",
-    "entry_hash": "e548b74cab650f22b3c85955e551d5394a1eac376b4e0ffbff0303f128632feb",
-    "sequence": 1630
+    "as_of_date": "2026-12-11",
+    "entry_hash": "b3dacc0a48ca529e0efe6da596d70c8c3b8926d6326b27035bd37d4011aab90b",
+    "sequence": 1665
   },
-  "chain_head": "615bfb90c67f45ea92d4084c10d9964a7ac7724c3427d8a840a5f898b03be65f",
+  "chain_head": "35e34ddd2a54106426d08c81adb62cd7f5461a51f704362f9f091b98f37bf256",
   "chain_ok": true,
   "columns": [
     "sequence",
@@ -55,7 +55,7 @@
       "rules_hash": "362d96f8d9170eb2d040f12db7f96c732d41c837b2163649b7b94ad6d30c1ba2"
     },
     {
-      "row_count": 4,
+      "row_count": 5,
       "rules_hash": "c978fb69081497a1ac1591c74d20f639c8a75f58aed522273c0edadcde45d31f"
     }
   ],
@@ -64,6 +64,6 @@
   "legacy_first_bad_sequence": 827,
   "rebaseline_reason": "Sequences 827-1003 include 65 rows whose entry_hash was computed over a Python negative zero that Postgres NUMERIC normalises away, so those rows cannot reproduce their own digest. All 65 are FSLR rows with a zero gross return, across 3 signals, with no unexplained residual; every prev_hash link still holds, so the damage is a sparse set and not a broken suffix. The table is append-only by trigger; the rows are frozen as written and are not edited. Verification of the live record restarts at this sequence, anchored on the frozen prefix's head. The write-path fix went live in 3480659 on 2026-09-07 and 1004 is the first row written after it. See docs/specs/2026-09-06-ledger-rebaseline.md.",
   "rebaseline_sequence": 1004,
-  "row_count": 8939,
-  "snapshot_date": "2026-12-10"
+  "row_count": 8940,
+  "snapshot_date": "2026-12-11"
 }
