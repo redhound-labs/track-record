@@ -1,10 +1,10 @@
 {
   "archive_head": {
-    "as_of_date": "2026-12-14",
-    "entry_hash": "1d3e6107fcfbd6901b6d8afedf596b4d1573825099e7c3abf7d61437907b85c0",
-    "sequence": 1773
+    "as_of_date": "2026-12-15",
+    "entry_hash": "a08ad23db3fedc43af22230b899da9f8b2500d508407432767535a11aaf6e7c5",
+    "sequence": 1821
   },
-  "chain_head": "7d251fa6e134b74c4be25f8171e8e488f6919cdcaf83c90ee041fba9b5c7e72c",
+  "chain_head": "618f63be8c1c70b991d60c5f09c729998c9dabf918d7ebc10c34bf15950580a1",
   "chain_ok": true,
   "columns": [
     "sequence",
@@ -47,15 +47,15 @@
       "rules_hash": "5686817024775e1f6e99fc3e9332a9556bb53a9dfcc4e24eb8aa98809d1c5ef1"
     },
     {
-      "row_count": 541,
+      "row_count": 543,
       "rules_hash": "004058c2847813dfb978e7daacda589ef2224898ec23767c2f54c1cba0fc2e1a"
     },
     {
-      "row_count": 4957,
+      "row_count": 5222,
       "rules_hash": "362d96f8d9170eb2d040f12db7f96c732d41c837b2163649b7b94ad6d30c1ba2"
     },
     {
-      "row_count": 5,
+      "row_count": 6,
       "rules_hash": "c978fb69081497a1ac1591c74d20f639c8a75f58aed522273c0edadcde45d31f"
     }
   ],
@@ -64,6 +64,6 @@
   "legacy_first_bad_sequence": 827,
   "rebaseline_reason": "Sequences 827-1003 include 65 rows whose entry_hash was computed over a Python negative zero that Postgres NUMERIC normalises away, so those rows cannot reproduce their own digest. All 65 are FSLR rows with a zero gross return, across 3 signals, with no unexplained residual; every prev_hash link still holds, so the damage is a sparse set and not a broken suffix. The table is append-only by trigger; the rows are frozen as written and are not edited. Verification of the live record restarts at this sequence, anchored on the frozen prefix's head. The write-path fix went live in 3480659 on 2026-09-07 and 1004 is the first row written after it. See docs/specs/2026-09-06-ledger-rebaseline.md.",
   "rebaseline_sequence": 1004,
-  "row_count": 9108,
-  "snapshot_date": "2026-12-14"
+  "row_count": 9376,
+  "snapshot_date": "2026-12-15"
 }
